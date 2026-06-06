@@ -1,0 +1,5 @@
+C:\Users\sindr\OneDrive\Desktop\ProiectIS\ProjIS.Tests\obj\Debug\net9.0\ProjIS.Tests.csproj.AssemblyReference.cache
+C:\Users\sindr\OneDrive\Desktop\ProiectIS\ProjIS.Tests\obj\Debug\net9.0\ProjIS.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sindr\OneDrive\Desktop\ProiectIS\ProjIS.Tests\obj\Debug\net9.0\ProjIS.Tests.AssemblyInfoInputs.cache
+C:\Users\sindr\OneDrive\Desktop\ProiectIS\ProjIS.Tests\obj\Debug\net9.0\ProjIS.Tests.AssemblyInfo.cs
+C:\Users\sindr\OneDrive\Desktop\ProiectIS\ProjIS.Tests\obj\Debug\net9.0\ProjIS.Tests.csproj.CoreCompileInputs.cache
