@@ -422,7 +422,11 @@ img {
 
 .footer {
   background: var(--color-primary-dark);
-  padding: var(--space-6) 0;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000
 }
 
 .footer__inner {

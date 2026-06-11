@@ -3249,19 +3249,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\sindr\\.nuget\\packages\\": {}
+    "/home/potens/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sindr\\OneDrive\\Desktop\\ProiectIS\\ProiectIS\\ProjIS.csproj",
+      "projectUniqueName": "/home/potens/ProjFinalIS/ProiectIS/ProjIS.csproj",
       "projectName": "ProjIS",
-      "projectPath": "C:\\Users\\sindr\\OneDrive\\Desktop\\ProiectIS\\ProiectIS\\ProjIS.csproj",
-      "packagesPath": "C:\\Users\\sindr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sindr\\OneDrive\\Desktop\\ProiectIS\\ProiectIS\\obj\\",
+      "projectPath": "/home/potens/ProjFinalIS/ProiectIS/ProjIS.csproj",
+      "packagesPath": "/home/potens/.nuget/packages/",
+      "outputPath": "/home/potens/ProjFinalIS/ProiectIS/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\sindr\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/potens/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -3345,7 +3345,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.201/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
